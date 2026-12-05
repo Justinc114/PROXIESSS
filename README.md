@@ -84,9 +84,11 @@ GTA: 5 (MIGHT NEED A PROXY BTW!)
 https://eta5.vercel.app
 
 Copper:
-https://copper.frostos.workers.dev/
-https://thebestproxyforstudying.b-cdn.net/
-https://bestproxy.b-cdn.net/
+https://copperion.pages.dev/
+https://copper.freesrv.com/
+https://copper-start.surge.sh/
+https://copperunb.vercel.app/
+https://copper.gghh.workers.dev/
 
 Kiwi:
 https://kahoot.si - 2222 (thats the code btw)
