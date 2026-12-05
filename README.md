@@ -109,7 +109,7 @@ https://mantle-menu.mantleunblocked.workers.dev/
 Temu Discord 🥹:
 https://nationalstandardcalculator.vercel.app/ (code is 4+6-2 then press =)
 
-(rust mc) https://rust-minecraft.b-cdn.net/
+(rust minecraft 🥹): https://web.carrot-craft.org/horizon-26-3-beta/
 
 Motion:
 https://motioneducation.vercel.app
