@@ -126,8 +126,9 @@ https://s3.us-east-2.amazonaws.com/apbiologygeometry/extra.svg?f3
 https://apgeometryhistory.pages.dev/extra.svg?f3
 
 
-Random ahh proxy: 
+Random ahh proxies: 
 https://s3.amazonaws.com/mathgrove/index.html
+https://advocacylgbtq.b-cdn.net/?sort=popular&show=classrooms
 
 Rosin: https://astral-math.robot-armies.com
 https://astral-math.robonauts.net
