@@ -117,12 +117,6 @@ Motion:
 https://motioneducation.vercel.app
 
 Flux:
-https://s3.us-east-2.amazonaws.com/cheatmshtypund/extra.svg?f3
-
-https://s3.us-east-2.amazonaws.com/aphistoryalgebra/extra.svg?f3
-
-https://s3.us-east-2.amazonaws.com/apbiologygeometry/extra.svg?f3
-
 https://apgeometryhistory.pages.dev/extra.svg?f3
 
 
@@ -146,7 +140,8 @@ https://astral-math.robot-agachado.com
 https://astral-math.robot-agachado.net
 https://astral-math.robot-agachado.org
 
-achroma: https://bikesense.org
+achroma: 
+https://bikesense.org
 
 Ark:
 https://apbiologytutoring.s3.amazonaws.com/extra.svg?f3
