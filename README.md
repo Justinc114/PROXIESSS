@@ -150,34 +150,19 @@ achroma: https://bikesense.org
 
 Ark:
 
-https://apbiologytutoring.s3.amazonaws
+https://apbiologytutoring.s3.amazonaws.com/extra.svg?f3
 
-.com/extra.svg?f3
+https://s3.us-east-2.amazonaws.com/apbiologytutoring/extra.svg?f3
 
-https://s3.us-east-2.amazonaws.com
+https://apbiologytutoring.s3.us-east-2.amazonaws.com/extra.svg?f3
 
-/apbiologytutoring/extra.svg?f3
+https://s3.dualstack.us-east-2.amazonaws.com/apbiologytutoring/extra.svg?f3
 
-https://apbiologytutoring.s3.us-east-2
-
-.amazonaws.com/extra.svg?f3
-
-https://s3.dualstack.us-east-2.amazonaws
-
-.com/apbiologytutoring/extra.svg?f3
-
-https://apbiologytutoring.s3.dualstack.us
-
--east-2.amazonaws.com/extra.svg?f3
+https://apbiologytutoring.s3.dualstack.us-east-2.amazonaws.com/extra.svg?f3
 
 https://apbiologytutoring.s3-us-east-2
-
 .amazonaws.com/extra.svg?f3
 
-https://s3-us-east-2.amazonaws.com
+https://s3-us-east-2.amazonaws.com/apbiologytutoring/extra.svg?f3
 
-/apbiologytutoring/extra.svg?f3
-
-https://apbiologytutoring.s3.us-east-2
-
-.amazonaws.com/extra.svg?f3
+https://apbiologytutoring.s3.us-east-2.amazonaws.com/extra.svg?f3
