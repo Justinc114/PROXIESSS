@@ -167,3 +167,6 @@ https://ctbtiagdnz.acharyabijay.com.np/
 
 Roblox:
 https://engine.fage-softwares.workers.dev/
+
+BrewOS:
+https://brewingchemistry.b-cdn.net/
